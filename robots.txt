@@ -1,13 +1,4 @@
 User-agent: *
 Allow: /
 
-# Bot của các công cụ SEO: không cho quét.
-User-agent: AhrefsBot
-User-agent: SemrushBot
-User-agent: MJ12bot
-User-agent: DotBot
-User-agent: BLEXBot
-User-agent: DataForSeoBot
-Disallow: /
-
 Sitemap: https://mausonnhadep.github.io/sitemap-index.xml
